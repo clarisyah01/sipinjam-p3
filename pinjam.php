@@ -78,11 +78,11 @@ $alat = mysqli_query($conn, "SELECT * FROM alat WHERE stok > 0 ORDER BY nama ASC
                     <div class="form-group col-md-6">
                         <label>Lama Pinjam</label>
                         <select name="lama" class="form-control">
-                            <option value="1">1 hari</option>
-                            <option value="3">3 hari</option>
-                            <option value="7">7 hari</option>
-                        </select>
-                    </div>
+    <option value="1">1 hari</option>
+    <option value="3">3 hari</option>
+    <option value="7">7 hari</option>
+    <option value="14">14 hari</option>
+</select>
                 </div>
                 <button type="submit" name="pinjam" class="btn btn-primary">Simpan Peminjaman</button>
             </form>
